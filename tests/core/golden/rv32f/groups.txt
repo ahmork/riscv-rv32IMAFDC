@@ -1,0 +1,8 @@
+fp_arith 22 48
+fp_sqrt_minmax 70 40
+fp_cmp_class 110 64
+fp_fma 174 36
+fp_cvt 210 48
+fp_move 258 16
+fp_round 274 56
+csr 330 24

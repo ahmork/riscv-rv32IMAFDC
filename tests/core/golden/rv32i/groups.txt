@@ -1,0 +1,6 @@
+alu_rr 6 40
+alu_imm 46 64
+upper 110 8
+mem 118 40
+branch 158 32
+jump 190 8

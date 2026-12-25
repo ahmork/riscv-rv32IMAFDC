@@ -1,0 +1,6 @@
+rv32i
+rv32ma
+rv32f
+rv32d
+rv32c
+pipeline
