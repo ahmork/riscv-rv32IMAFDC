@@ -1,6 +1,4 @@
 # RV32IMAFDC 5-stage pipelined processor
-
-![CI](../../actions/workflows/ci.yml/badge.svg)
  
 This is an extended version of 5-stage pipelined RISC-V RV32I core with extentions Atomic, Mul/Div, Float/Double-float, Compress written in Verilog. Signal names follow the `<Name><Stage>` convention used in Harris & Harris, *Digital Design and Computer Architecture: RISC-V Edition* (`PCF`, `InstrD`, `RD1E`, `ALUResultM`,
 `ResultW`, ...), so the code reads like the textbook pipeline. The diagram below was drawn for this design.
